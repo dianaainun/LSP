@@ -1,0 +1,10 @@
+CREATE DATABASE db_smk;
+USE db_smk;
+CREATE TABLE siswa (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nis VARCHAR(10) NOT NULL,
+  nama VARCHAR(100) NOT NULL,
+  jurusan VARCHAR(50),
+  kelas VARCHAR(10),
+  email VARCHAR(50)
+);
